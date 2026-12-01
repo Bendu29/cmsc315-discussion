@@ -1,23 +1,25 @@
-# Unit 7 Discussion: Sorting Algorithms
+# Unit 8 Discussion: Breadth-First Search (BFS)
 
 ## Overview
 
-This assignment compares Bubble Sort and Merge Sort.
+This assignment explores graph traversal using Breadth-First Search (BFS).
 
 ## Learning Objectives
 
-- Implement Bubble Sort
-- Implement Merge Sort
-- Understand divide-and-conquer
-- Compare algorithm efficiency
+- Represent graphs using adjacency lists
+- Implement BFS
+- Use queues in graph traversal
+- Analyze graph traversal behavior
 
 ## Requirements
 
-1. Test Bubble Sort and Merge Sort.
-2. Use multiple datasets.
-3. Demonstrate edge cases.
-4. Analyze performance.
-5. Create a real-world sorting example.
+1. Create a graph.
+2. Perform BFS traversal.
+3. Add nodes or edges.
+4. Demonstrate edge cases.
+5. Analyze BFS behavior.
+6. Create a real-world graph example.
+
 
 ## Discussion Board Reflection
 
@@ -27,4 +29,5 @@ Your reflection should be approximately 150–200 words and address the followin
 
 1. What concepts or skills did you learn while completing this assignment?
 2. What challenges did you encounter, and how did you overcome them?
-3. Compare and constrast each sorting algorithm based on efficiency differences, tradeoffs made, and when to each.
+3. Compare BFS and DFS conceptually and describe real-world applications and use cases.
+
